@@ -1,14 +1,5 @@
 ### Relnik
 
-Independent open-source software, AI workflows, and motion-driven demos.
-Everything here is built and documented in public.
+Independent software lab. Small, fast, zero-bloat tools.
 
----
-
-**Focus**
-- Open-source tools & web experiments
-- Practical AI workflows
-- Visual & motion breakdowns
-
-**Links**
-- X · Threads · TikTok · Instagram (`@relnik`)
+[X](https://x.com/relnikdev) · [Threads](https://www.threads.com/@relnikhq?hl=id)
